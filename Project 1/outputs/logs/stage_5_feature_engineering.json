@@ -1,0 +1,41 @@
+{
+    "stage_number": 5,
+    "stage_name": "Feature Engineering",
+    "action_taken": [
+        "Separated features and target",
+        "Performed stratified train-test split",
+        "Applied One-Hot Encoding",
+        "Applied Standard Scaling",
+        "Prevented data leakage by fitting preprocessing only on training data"
+    ],
+    "input_shape": [
+        99999,
+        9
+    ],
+    "output_summary": {
+        "training_samples": 79999,
+        "testing_samples": 20000,
+        "processed_training_shape": [
+            79999,
+            15
+        ],
+        "processed_testing_shape": [
+            20000,
+            15
+        ],
+        "class_distribution_training": {
+            "0": 73197,
+            "1": 6802
+        },
+        "class_distribution_testing": {
+            "0": 18300,
+            "1": 1700
+        }
+    },
+    "stage_passed": true,
+    "run_id": "diabetes-risk-prediction-001",
+    "timestamp": "2026-12-13T02:58:42.215441",
+    "duration_ms": 1583.5,
+    "notes": "Preprocessing fitted only on training data to prevent data leakage.",
+    "data_version": "diabetes_cleaned_v1"
+}

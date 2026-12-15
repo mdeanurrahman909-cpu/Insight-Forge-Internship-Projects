@@ -1,0 +1,52 @@
+{
+    "stage_number": 3,
+    "stage_name": "Data Cleaning",
+    "action_taken": [
+        "Loaded original diabetes dataset",
+        "Checked missing values",
+        "Removed duplicate records",
+        "Checked invalid numerical values",
+        "Verified binary columns",
+        "Saved cleaned dataset"
+    ],
+    "input_shape": [
+        100000,
+        9
+    ],
+    "output_summary": {
+        "cleaned_shape": [
+            99999,
+            9
+        ],
+        "duplicates_removed": 1,
+        "remaining_duplicates": 0,
+        "missing_values_before": 0,
+        "missing_values_after": 0,
+        "invalid_value_checks": {
+            "age_non_positive": 0,
+            "bmi_non_positive": 0,
+            "hba1c_non_positive": 0,
+            "glucose_non_positive": 0
+        },
+        "binary_column_checks": {
+            "hypertension": [
+                0,
+                1
+            ],
+            "heart_disease": [
+                0,
+                1
+            ],
+            "diabetes": [
+                0,
+                1
+            ]
+        }
+    },
+    "stage_passed": true,
+    "run_id": "diabetes-risk-prediction-001",
+    "timestamp": "2026-12-13T02:58:29.172860",
+    "duration_ms": 545.11,
+    "notes": "Original dataset preserved. Duplicate rows removed. No missing values or invalid numerical values found.",
+    "data_version": "diabetes_cleaned_v1"
+}

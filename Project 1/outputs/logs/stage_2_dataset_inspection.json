@@ -1,0 +1,50 @@
+{
+    "stage_number": 2,
+    "stage_name": "Dataset Inspection",
+    "action_taken": [
+        "Loaded original diabetes dataset",
+        "Checked dataset dimensions",
+        "Checked column names and data types",
+        "Examined diabetes class distribution"
+    ],
+    "input_shape": [
+        100000,
+        9
+    ],
+    "output_summary": {
+        "rows": 100000,
+        "columns": 9,
+        "column_names": [
+            "gender",
+            "age",
+            "hypertension",
+            "heart_disease",
+            "smoking_history",
+            "bmi",
+            "HbA1c_level",
+            "blood_glucose_level",
+            "diabetes"
+        ],
+        "data_types": {
+            "gender": "str",
+            "age": "float64",
+            "hypertension": "int64",
+            "heart_disease": "int64",
+            "smoking_history": "str",
+            "bmi": "float64",
+            "HbA1c_level": "float64",
+            "blood_glucose_level": "int64",
+            "diabetes": "int64"
+        },
+        "diabetes_distribution": {
+            "0": 91498,
+            "1": 8502
+        }
+    },
+    "stage_passed": true,
+    "run_id": "diabetes-risk-prediction-001",
+    "timestamp": "2026-12-13T02:58:58.793477",
+    "duration_ms": 48.41,
+    "notes": "Original dataset inspection completed.",
+    "data_version": "diabetes_cleaned_v1"
+}

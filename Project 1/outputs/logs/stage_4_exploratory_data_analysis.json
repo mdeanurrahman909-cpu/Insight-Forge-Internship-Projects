@@ -1,0 +1,35 @@
+{
+    "stage_number": 4,
+    "stage_name": "Exploratory Data Analysis",
+    "action_taken": [
+        "Generated distribution plots",
+        "Analyzed numerical feature distributions",
+        "Generated correlation heatmap",
+        "Reviewed feature correlations"
+    ],
+    "input_shape": [
+        99999,
+        9
+    ],
+    "output_summary": {
+        "required_plots": 8,
+        "generated_plots": 8,
+        "plot_files": [
+            "diabetes_distribution.png",
+            "age_distribution.png",
+            "bmi_distribution.png",
+            "hba1c_distribution.png",
+            "glucose_distribution.png",
+            "gender_distribution.png",
+            "smoking_distribution.png",
+            "correlation_heatmap.png"
+        ],
+        "all_plots_generated": true
+    },
+    "stage_passed": true,
+    "run_id": "diabetes-risk-prediction-001",
+    "timestamp": "2026-12-13T02:58:58.850729",
+    "duration_ms": 0.64,
+    "notes": "EDA plots verified from the project outputs folder.",
+    "data_version": "diabetes_cleaned_v1"
+}
