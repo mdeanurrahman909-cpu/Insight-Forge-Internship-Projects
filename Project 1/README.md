@@ -216,3 +216,20 @@ The model is not a medical diagnostic tool and must not be used to make clinical
 
 Insight Forge Machine Learning Internship  
 Project 1 — Diabetes Risk Prediction
+
+## Screenshots and Visual Results
+
+### 1. Diabetes Distribution
+![Diabetes Distribution](outputs/plots/diabetes_distribution.png)
+
+### 2. Correlation Heatmap
+![Correlation Heatmap](outputs/plots/correlation_heatmap.png)
+
+### 3. ROC Curve Comparison
+![ROC Curve Comparison](outputs/plots/roc_curve_comparison.png)
+
+### 4. Logistic Regression Confusion Matrix
+![Logistic Regression Confusion Matrix](outputs/plots/logistic_regression_confusion_matrix.png)
+
+### 5. Random Forest Confusion Matrix
+![Random Forest Confusion Matrix](outputs/plots/random_forest_confusion_matrix.png)
